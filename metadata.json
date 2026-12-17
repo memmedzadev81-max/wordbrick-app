@@ -1,0 +1,6 @@
+{
+  "name": "WordBrick - İnteraktiv İngilis Dili Öyrənmə Platforması",
+  "description": "Leitner təkrar qutuları, kərpic cümlə qurucusu, kölgə (shadowing) metodu, yüzlərlə hazır söz, AI ilə yeni sözlər və analitika paneli ilə zəngin İngilis dili öyrənmə sistemi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

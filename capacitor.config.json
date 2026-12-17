@@ -1,0 +1,8 @@
+{
+  "appId": "az.wordbrick.app",
+  "appName": "WordBrick",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

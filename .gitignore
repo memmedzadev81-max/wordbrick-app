@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# APK imza açarı (heç vaxt GitHub-a yükləməyin)
+*.keystore
+android/keystore-password.txt
+android/keystore-base64.txt

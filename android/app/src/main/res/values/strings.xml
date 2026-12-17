@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WordBrick</string>
+    <string name="title_activity_main">WordBrick</string>
+    <string name="package_name">az.wordbrick.app</string>
+    <string name="custom_url_scheme">az.wordbrick.app</string>
+</resources>
