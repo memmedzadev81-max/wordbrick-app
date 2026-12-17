@@ -11,3 +11,4 @@ coverage/
 *.keystore
 android/keystore-password.txt
 android/keystore-base64.txt
+.netlify/
