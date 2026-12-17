@@ -67,7 +67,7 @@ jobs:
           name: WordBrick-apk
           path: WordBrick.apk
 
-      - name: "Releases" səhifəsində yayımla
+      - name: Releases səhifəsində yayımla
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.${{ github.run_number }}
