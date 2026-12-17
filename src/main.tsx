@@ -1,6 +1,7 @@
 import {createRoot} from 'react-dom/client';
 import {registerSW} from 'virtual:pwa-register';
 import {Capacitor} from '@capacitor/core';
+import {installNativeSpeech} from './utils/nativeSpeech';
 import App from './App.tsx';
 import './index.css';
 
@@ -10,6 +11,9 @@ import './index.css';
 const API_BASE = (import.meta.env.VITE_API_BASE || '').replace(/\/+$/, '');
 
 if (Capacitor.isNativePlatform()) {
+  // Sözlərin səsləndirilməsi Android-in öz səs xidməti ilə işləsin
+  installNativeSpeech();
+
   const originalFetch = window.fetch.bind(window);
   window.fetch = (input: RequestInfo | URL, init?: RequestInit) => {
     if (typeof input === 'string' && input.startsWith('/api/')) {
